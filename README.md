@@ -78,6 +78,7 @@ future.
   - [ ] `testify`
 - [x] Vimscript
 - [x] Javascript
+  - [x] TypeScript
   - [x] Node
   - [x] Express
   - [x] Jest
